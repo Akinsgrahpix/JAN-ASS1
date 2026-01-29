@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+    <script>
+       const pattern = /hello/;
+       console.log(pattern.test("hello world"));
+       
+       const me = /bring/;
+       console.log(me.test("go and sleep"));
+
+
+       const check = /\d/;
+       console.log(check.test("1234567890"));
+
+       const emailPatterns = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
+       console.log(emailPatterns.test ("test%-muhammadmahadiakindele@gmail.com"));
+
+       
+    const emailPattern = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
+    console.log(emailPattern.test ("testT-muhammadmahadiakindele@gmail.com"));
+
+
+
+    const emailPatternn = /^[\w.%+-]+@[\w.-]+\.[\w]{2,}$/;
+    console.log(emailPatternn.test ("testT-muhammadmahadiakindele@gmail.com.ng"));
+
+    </script>
+</body>
+</html>
